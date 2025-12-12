@@ -1,0 +1,249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|c:\\users\\nirav\\onedrive\\desktop\\task-collaboration-system-final-project-team-5\\team5_taskcollaborationapp\\team5_taskcollaborationapp_backnend\\team5_taskcollaborationapp_backnend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|solutionrelative:team5_taskcollaborationapp_backnend\\team5_taskcollaborationapp_backnend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|c:\\users\\nirav\\onedrive\\desktop\\task-collaboration-system-final-project-team-5\\team5_taskcollaborationapp\\team5_taskcollaborationapp_backnend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|solutionrelative:team5_taskcollaborationapp_backnend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|c:\\users\\nirav\\onedrive\\desktop\\task-collaboration-system-final-project-team-5\\team5_taskcollaborationapp\\team5_taskcollaborationapp_backnend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|solutionrelative:team5_taskcollaborationapp_backnend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|c:\\users\\nirav\\onedrive\\desktop\\task-collaboration-system-final-project-team-5\\team5_taskcollaborationapp\\team5_taskcollaborationapp_backnend\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|solutionrelative:team5_taskcollaborationapp_backnend\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|c:\\users\\nirav\\onedrive\\desktop\\task-collaboration-system-final-project-team-5\\team5_taskcollaborationapp\\team5_taskcollaborationapp_backnend\\model\\taskcreaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|solutionrelative:team5_taskcollaborationapp_backnend\\model\\taskcreaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|c:\\users\\nirav\\onedrive\\desktop\\task-collaboration-system-final-project-team-5\\team5_taskcollaborationapp\\team5_taskcollaborationapp_backnend\\model\\taskstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|solutionrelative:team5_taskcollaborationapp_backnend\\model\\taskstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|c:\\users\\nirav\\onedrive\\desktop\\task-collaboration-system-final-project-team-5\\team5_taskcollaborationapp\\team5_taskcollaborationapp_backnend\\model\\taskupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|solutionrelative:team5_taskcollaborationapp_backnend\\model\\taskupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|c:\\users\\nirav\\onedrive\\desktop\\task-collaboration-system-final-project-team-5\\team5_taskcollaborationapp\\team5_taskcollaborationapp_backnend\\model\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|solutionrelative:team5_taskcollaborationapp_backnend\\model\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|c:\\users\\nirav\\onedrive\\desktop\\task-collaboration-system-final-project-team-5\\team5_taskcollaborationapp\\team5_taskcollaborationapp_backnend\\model\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|solutionrelative:team5_taskcollaborationapp_backnend\\model\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|c:\\users\\nirav\\onedrive\\desktop\\task-collaboration-system-final-project-team-5\\team5_taskcollaborationapp\\team5_taskcollaborationapp_backnend\\model\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|solutionrelative:team5_taskcollaborationapp_backnend\\model\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|c:\\users\\nirav\\onedrive\\desktop\\task-collaboration-system-final-project-team-5\\team5_taskcollaborationapp\\team5_taskcollaborationapp_backnend\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|solutionrelative:team5_taskcollaborationapp_backnend\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF23EA66-741D-438E-92E3-8575D1C813FF}|Team5_TaskCollaborationApp_UI\\Team5_TaskCollaborationApp_UI.csproj|c:\\users\\nirav\\onedrive\\desktop\\task-collaboration-system-final-project-team-5\\team5_taskcollaborationapp\\team5_taskcollaborationapp_ui\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FF23EA66-741D-438E-92E3-8575D1C813FF}|Team5_TaskCollaborationApp_UI\\Team5_TaskCollaborationApp_UI.csproj|solutionrelative:team5_taskcollaborationapp_ui\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|c:\\users\\nirav\\onedrive\\desktop\\task-collaboration-system-final-project-team-5\\team5_taskcollaborationapp\\team5_taskcollaborationapp_backnend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3C2E67D9-0A08-4740-AB1D-4464E0C4B096}|Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj|solutionrelative:team5_taskcollaborationapp_backnend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Team5_TaskCollaborationApp_Backnend",
+              "DocumentMoniker": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj",
+              "RelativeDocumentMoniker": "Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj",
+              "ToolTip": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj",
+              "RelativeToolTip": "Team5_TaskCollaborationApp_Backnend\\Team5_TaskCollaborationApp_Backnend.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-12T08:10:33.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Program.cs",
+              "RelativeDocumentMoniker": "Team5_TaskCollaborationApp_Backnend\\Program.cs",
+              "ToolTip": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Program.cs",
+              "RelativeToolTip": "Team5_TaskCollaborationApp_Backnend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:30:23.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Team5_TaskCollaborationApp_Backnend\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Team5_TaskCollaborationApp_Backnend\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:24:34.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskUpdateRequest.cs",
+              "DocumentMoniker": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Model\\TaskUpdateRequest.cs",
+              "RelativeDocumentMoniker": "Team5_TaskCollaborationApp_Backnend\\Model\\TaskUpdateRequest.cs",
+              "ToolTip": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Model\\TaskUpdateRequest.cs",
+              "RelativeToolTip": "Team5_TaskCollaborationApp_Backnend\\Model\\TaskUpdateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:23:51.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TaskCreateRequest.cs",
+              "DocumentMoniker": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Model\\TaskCreateRequest.cs",
+              "RelativeDocumentMoniker": "Team5_TaskCollaborationApp_Backnend\\Model\\TaskCreateRequest.cs",
+              "ToolTip": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Model\\TaskCreateRequest.cs",
+              "RelativeToolTip": "Team5_TaskCollaborationApp_Backnend\\Model\\TaskCreateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:23:30.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Model\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "Team5_TaskCollaborationApp_Backnend\\Model\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Model\\LoginRequest.cs",
+              "RelativeToolTip": "Team5_TaskCollaborationApp_Backnend\\Model\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:22:54.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Model\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "Team5_TaskCollaborationApp_Backnend\\Model\\RegisterRequest.cs",
+              "ToolTip": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Model\\RegisterRequest.cs",
+              "RelativeToolTip": "Team5_TaskCollaborationApp_Backnend\\Model\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:22:32.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Model\\TaskItem.cs",
+              "RelativeDocumentMoniker": "Team5_TaskCollaborationApp_Backnend\\Model\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Model\\TaskItem.cs",
+              "RelativeToolTip": "Team5_TaskCollaborationApp_Backnend\\Model\\TaskItem.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:21:25.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Model\\User.cs",
+              "RelativeDocumentMoniker": "Team5_TaskCollaborationApp_Backnend\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Model\\User.cs",
+              "RelativeToolTip": "Team5_TaskCollaborationApp_Backnend\\Model\\User.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwBQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:20:57.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskStatus.cs",
+              "DocumentMoniker": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Model\\TaskStatus.cs",
+              "RelativeDocumentMoniker": "Team5_TaskCollaborationApp_Backnend\\Model\\TaskStatus.cs",
+              "ToolTip": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Model\\TaskStatus.cs",
+              "RelativeToolTip": "Team5_TaskCollaborationApp_Backnend\\Model\\TaskStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:20:30.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_UI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Team5_TaskCollaborationApp_UI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_UI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Team5_TaskCollaborationApp_UI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T05:50:03.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Team5_TaskCollaborationApp_Backnend\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Team5_TaskCollaborationApp_Backnend\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T05:49:41.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\appsettings.json",
+              "RelativeDocumentMoniker": "Team5_TaskCollaborationApp_Backnend\\appsettings.json",
+              "ToolTip": "C:\\Users\\nirav\\OneDrive\\Desktop\\Task-collaboration-system-Final-Project-Team-5\\Team5_TaskCollaborationApp\\Team5_TaskCollaborationApp_Backnend\\appsettings.json",
+              "RelativeToolTip": "Team5_TaskCollaborationApp_Backnend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T05:49:34.161Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
